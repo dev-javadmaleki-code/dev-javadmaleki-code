@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Mohammad Javad Maleki 👋
 
-<!--
-**dev-javadmaleki-code/dev-javadmaleki-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Developer | Exploring AI Engineering
 
-Here are some ideas to get you started:
+I'm passionate about software development, technology, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently building my programming foundations, focusing on JavaScript, web development, and software engineering fundamentals.
+
+What I'm Learning
+
+- JavaScript
+- HTML & CSS
+- Git & GitHub
+- Software Development
+- AI Engineering
+
+My Goals
+
+- Build practical and meaningful projects
+- Improve my software engineering skills
+- Explore AI-powered applications and technologies
+- Connect and collaborate with developers worldwide
+
+Let's Connect
+
+- GitHub: "@dev-javadmaleki-code" (https://github.com/dev-javadmaleki-code)
+
+Always learning. Always building. Always improving.
